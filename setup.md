@@ -284,4 +284,4 @@ git clone https://github.com/coopengo/tryton-training.git
 
 You now have a working development environment, to which we successfully
 connected using the client. We will now proceed to [actually creating a
-module](5.0-step1).
+module](step1).

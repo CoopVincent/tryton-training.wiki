@@ -1,6 +1,6 @@
 # Step 2 - Linking models together
 
-We juste finished learning the [module basics](5.0-step1). To be sure, you
+We juste finished learning the [module basics](step1). To be sure, you
 should update your environment on the ``step2`` branch:
 ``` bash
 git checkout 5.0/step2
@@ -341,11 +341,11 @@ later if you have to*
 You can compare your code with that of the ``step2_homework`` branch for
 differences.
 
-You can read [here](5.0-step2-correction) about what you should have done, and
+You can read [here](step2-correction) about what you should have done, and
 why.
 
 ## What's next
 
 You can understand the data structure of a tryton modelisation, and how
-different models are related to one another. [Next](5.0-step3) we will add
+different models are related to one another. [Next](step3) we will add
 some actual data to our models.

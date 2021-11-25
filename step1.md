@@ -518,10 +518,10 @@ see it change*
 You can compare your code with that of the ``step1_homework`` branch for
 differences.
 
-You can read [here](5.0-step1-correction) about what you should have done, and
+You can read [here](step1-correction) about what you should have done, and
 why.
 
 ## What's next
 
 You now know about a module structure, and the basics of defining a model in
-tryton. [Next](5.0-step2) we are going to link our models together.
+tryton. [Next](step2) we are going to link our models together.

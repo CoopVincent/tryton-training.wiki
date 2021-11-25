@@ -1,6 +1,6 @@
 # Step 10 - Overriding modules
 
-Now that we have [a complete module](5.0-step9), we are going to doing a
+Now that we have [a complete module](step9), we are going to doing a
 "real-life" exemple of making another one, which will add new functionalities
 to it.
 
@@ -239,7 +239,7 @@ setup(name=name,
 </p>
 </details>
 
-Now we can install the module by (remember [step 1](5.0-step1)):
+Now we can install the module by (remember [step 1](step1)):
 
 ``` bash
 # Install the module
@@ -790,7 +790,7 @@ There are two interesting things that you should note here.
     files, and must be repaced by ``&lt;`` and ``&gt;`` respectively
 - In ``act_open_book_checkouts``, the domain we use is
     ``[('exemplary.book', '=', Eval('id'))]``. We already talked about this in
-    the [constraint step](5.0-step6): It is possible to "follow" ``Many2One``
+    the [constraint step](step6): It is possible to "follow" ``Many2One``
     fields in domains. Here, we want to get the list of all checkouts on any
     exemplary of the currently selected book. We could have done it by creating
     a ``Function`` field ``book`` on the ``library.checkout`` model, but this
@@ -1210,7 +1210,7 @@ While you are here, something that could be useful is to add a way to search on
 the ``rec_name`` of ``library.book.exemplary``. This will allow the user to
 find an exemplary by directly typing in its identifier, or book title. Indeed,
 ``rec_name`` is where default searches are made. Since we defined a custom
-getter for this field [earlier](5.0-step5), we could as well define a custom
+getter for this field [earlier](step5), we could as well define a custom
 searcher. Please do so, it is an easy one.
 
 <details>

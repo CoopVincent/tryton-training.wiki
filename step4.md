@@ -1,10 +1,10 @@
 # Step 4 - User Interface
 
-We now have a [few models](5.0-step1) with [data](5.0-step3) in them. We will
+We now have a [few models](step1) with [data](step3) in them. We will
 now display it to the end user so that he can populate his database with
 informations.
 
-In [step 1](5.0-step1), we talked about the module structure, and we created
+In [step 1](step1), we talked about the module structure, and we created
 many xml files. There are two families of xml files in tryton:
 - Data xml files are those that are referenced in the ``tryton.cfg`` file, and
     include record to be included in the database on module installation /
@@ -96,7 +96,7 @@ Let's decompose the action:
     <field name="res_model">library.author</field>
 </record>
 ```
-This is a record, the same as when we created views in [step 1](5.0-step1).
+This is a record, the same as when we created views in [step 1](step1).
 The model is not the same though. It was ``ir.ui.view``, here it is
 ``ir.action.act_window``. This means that the entity we are creating is an
 action, of type "window". Window action will used to create a new tab in the
@@ -115,7 +115,7 @@ So here, we are:
 
 The two remaining entities are records of the ``ir.action.act_window.view``
 model. If you remember the naming rules for models that we talked about in
-[step 1](5.0-step1), that sort of indicates that this model is a ``view``
+[step 1](step1), that sort of indicates that this model is a ``view``
 linked to the ``ir.action.act_window`` model.
 ``` xml
 <record model="ir.action.act_window.view" id="act_author_view_list">
@@ -135,7 +135,7 @@ the ``eval`` attribute to tell tryton to python evaluate the string as the
 value.
 
 The second attribute is ``view``. We need to tell tryton which view we want to
-use. We already declared in [step 1](5.0-step1) the views we will need, so we
+use. We already declared in [step 1](step1) the views we will need, so we
 just need to reference them through their ``id`` using the ``ref`` keyword.
 Here, ``author_view_list`` is used to match the ``id`` of the ``ir.ui.view``
 record we created before.
@@ -440,11 +440,11 @@ server, and restarting the client!
     need help on how you can achieve what you want
 
 You can compare your code with that of the ``step4_homework`` branch for
-differences. You can then read [here](5.0-step4-correction) about what you
+differences. You can then read [here](step4-correction) about what you
 should have done, and why.
 
 ## What's next
 
 We are starting to have a usable library management module. The next step will
-be dedicated to [function fields](5.0-step5), which are critical to make a good
+be dedicated to [function fields](step5), which are critical to make a good
 tryton application.

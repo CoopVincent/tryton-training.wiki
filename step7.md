@@ -1,6 +1,6 @@
 # Step 7 - Advanced Dynamicity
 
-We just saw [how to add dynamicity](5.0-step6) by using ``states`` and
+We just saw [how to add dynamicity](step6) by using ``states`` and
 ``domains``. Tryton provides other tools to make everything "feel right". For
 instance, something that probably bothered you (until now) was that
 ``Function`` fields were not updated / set when creating or modifying a
@@ -103,7 +103,7 @@ on the server to update the ``<field_name>`` field.
 
 Basically, remember how we explained that field informations were sent to the
 client when it required to display a view (It was [when we talked about the
-``Eval`` keyword][5.0-step6)? In fact the server sends many informations to the
+``Eval`` keyword][step6)? In fact the server sends many informations to the
 client, including this one: what ``on_change_with_`` methods should be called
 when each field in the view is modified ?
 
@@ -285,7 +285,7 @@ You are going to add default values and on_changes:
 
 Once you are done, you can compare your code with that of the
 ``step7_homework`` branch for differences. You can then read
-[here](5.0-step7-correction) about what you should have done, and why.
+[here](step7-correction) about what you should have done, and why.
 
 ## What's next
 
@@ -293,4 +293,4 @@ Our user interface and experience is getting better, and we can now make sure
 there are no inconsistencies between what we require from our users and what
 they can do.
 
-[Next](5.0-step8) we are going to add a new tool in our UI toolbox, Wizards.
+[Next](step8) we are going to add a new tool in our UI toolbox, Wizards.

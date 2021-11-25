@@ -1,6 +1,6 @@
 # Step 5 - Function fields
 
-We now have a model, data and [the possibility to use them](5.0-step4). Once
+We now have a model, data and [the possibility to use them](step4). Once
 again, you should update your environment on the ``step5`` branch to make sure
 that you are up to date:
 ``` bash
@@ -18,7 +18,7 @@ What you need to understand is that tryton uses fields for everything:
 - You also need fields to fine-tune the interface
 
 So let's focus on the first point, which is easier to understand. We told
-[earlier](5.0-step3) that you should as much as possible avoid to duplicate
+[earlier](step3) that you should as much as possible avoid to duplicate
 information. We even said that, for instance, storing the number of books of an
 author should not be done with a field, because it could be calculated.
 
@@ -416,7 +416,7 @@ done in tryton, in the next step.
 
 ## Order
 
-As explained in [step 4](5.0-step4), all columns that are displayed to the
+As explained in [step 4](step4), all columns that are displayed to the
 users in a tree view can be clicked on to order the list of values on that
 column. The same way as for searches, tryton converts the request to order in a
 SQL query which includes the order criterion. The same as searches,
@@ -447,7 +447,7 @@ too costly, and the field not so often used.
 
 ## rec_name
 
-We saw in [the previous step](5.0-step4) that we could use the ``_rec_name``
+We saw in [the previous step](step4) that we could use the ``_rec_name``
 variable to tell tryton how it should display a record. For now, we set it
 to an existing ``Char`` fields, and it looked good.
 
@@ -476,7 +476,7 @@ yourself the following questions:
 - Should there be a searcher method ?
 
 For every field you should follow the rules that were detailed in [step
-3](5.0-step3) regarding naming, positioning, etc. You should as well add the
+3](step3) regarding naming, positioning, etc. You should as well add the
 fields in the views, and check that they are properly calculated. If there are
 ``Function`` fields for which you think there should be a searcher, declare it
 but leave it empty for now (we did not learn how to write it yet).
@@ -494,12 +494,12 @@ Here are the fields that you should add:
 
 Once you are done, you can compare your code with that of the
 ``step5_homework`` branch for differences. You can then read
-[here](5.0-step5-correction) about what you should have done, and why.
+[here](step5-correction) about what you should have done, and why.
 
 ## What's next
 
 We are fleshing up our model with calculated informations, which are the last
 building blocks of tryton.
 
-[Next](5.0-step6) we are going to add constraints and rules on our models /
+[Next](step6) we are going to add constraints and rules on our models /
 fields to have consistency across our data.

@@ -1,6 +1,6 @@
 # Step 3 - Adding fields
 
-We now have s [basic structure](5.0-step1) and [relations](5.0-step2) in that
+We now have s [basic structure](step1) and [relations](step2) in that
 structure. You may update on the ``step3`` to get a clean version:
 ``` bash
 git checkout 5.0/step3
@@ -372,11 +372,11 @@ Here are the fields that you should add:
 - An identifier on an exemplary
 
 You can compare your code with that of the ``step3_homework`` branch for
-differences. You can then read [here](5.0-step3-correction) about what you
+differences. You can then read [here](step3-correction) about what you
 should have done, and why.
 
 ## What's next
 
 At this point, you still cannot actually "see" what you have been working on.
 This is about to change, as we will now add a way to create some data in the
-database through the [user interface](5.0-step4).
+database through the [user interface](step4).
